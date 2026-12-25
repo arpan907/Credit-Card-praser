@@ -1,0 +1,6 @@
+{
+  "name": "CardLedger India — Amex Comparison Matrix",
+  "description": "Structured side-by-side comparison table and live Google Search-grounded extractor for six American Express India charge and credit cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
